@@ -1,0 +1,1 @@
+[フッターを編集](https://github.com/ユーザーID/リポジトリ名/wiki/_Footer/_edit)
