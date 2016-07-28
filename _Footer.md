@@ -1,1 +1,1 @@
-[フッターを編集](https://github.com/ユーザーID/リポジトリ名/wiki/_Footer/_edit)
+[フッターを編集](https://github.com/t-saeko/public/wiki/_Footer/_edit)
